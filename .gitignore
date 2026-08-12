@@ -1,0 +1,14 @@
+# Raw dataset
+data/*.csv
+data/*.zip
+
+# SQLite database
+database/*.db
+database/*.db-journal
+
+# Power BI files
+dashboard/*.pbix
+
+# OS files
+Thumbs.db
+.DS_Store
